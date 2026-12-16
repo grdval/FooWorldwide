@@ -69,6 +69,15 @@ import renzoGifBackground from './assets/renzofoo.gif';
 import daisukeFooImage from './assets/daisukefoo.jpg';
 import daisukeAudio from './assets/daisukefoo.mp3';
 import daisukeGifBackground from './assets/daisukefoo.gif';
+import ivyFooImage from './assets/ivyfoo.jpg';
+import ivyAudio from './assets/ivyfoo.mp3';
+import ivyGifBackground from './assets/ivyfoo.gif';
+import drewFooImage from './assets/drewfoo.jpg';
+import drewAudio from './assets/drewfoo.mp3';
+import drewGifBackground from './assets/drewfoo.gif';
+import zachFooImage from './assets/zachfoo.jpg';
+import zachAudio from './assets/zachfoo.mp3';
+import zachGifBackground from './assets/zachfoo.gif';
 
 
 
@@ -79,7 +88,7 @@ const memberDirectory = [
     slug: 'ban-foo',
     name: 'Ban Foo',
     category: 'OWNER',
-    aliases: ['Vargas', 'Who', 'Demeo', 'Richman', 'Blast', 'ᴀʟQᴜɪᴢᴀʀ', 'Swaggero'],
+    aliases: ['Vargas', 'Who', 'Demeo', 'Richman', 'Blast', 'ᴀʟQᴜɪᴢᴀʀ', 'Swaggero', 'Bugsy'],
     youtubeUrl: 'https://www.youtube.com/@BanSwaggero',
     tiktokUrl: 'https://www.tiktok.com/@why.bannn',
     image: banfooImage,
@@ -139,7 +148,7 @@ const memberDirectory = [
     slug: 'kuri-foo',
     name: 'Kuri Foo',
     category: 'HEAD FOO',
-    aliases: ['Who', 'Kushman'],
+    aliases: ['Who', 'Kushman', 'Richman'],
     youtubeUrl: '',
     tiktokUrl: 'https://www.tiktok.com/@_kuurii',
     image: kuriFooImage,
@@ -200,7 +209,7 @@ const memberDirectory = [
     slug: 'soleil-foo',
     name: 'Soleil Foo',
     category: 'HEAD FOO',
-    aliases: ['DRAGON', 'MENDEZ', 'EXODUS', 'NO MERCY', 'AYASE', 'ASHCROFT'],
+    aliases: ['DRAGON', 'MENDEZ', 'EXODUS', 'NO MERCY', 'AYASE', 'ASHCROFT', 'Richman'],
     youtubeUrl: 'https://youtube.com/@soleil2much?si=9-glwJnJSEkS8g1K',
     tiktokUrl: 'https://www.tiktok.com/@shesolei1_?_r=1&_t=ZS-9BG9XzjmXbh',
     image: soleilFooImage,
@@ -301,6 +310,37 @@ const memberDirectory = [
     tiktokUrl: 'https://www.tiktok.com/@fgstdaisu',
     image: daisukeFooImage,
   },
+
+  {
+    slug: 'ivy-foo',
+    name: 'Ivy Foo',
+    category: 'FOO',
+    aliases: ['Celestia', 'Avellanoza', 'ESP', 'Lonestar'],
+    youtubeUrl: 'https://www.youtube.com/@ivymwa',
+    tiktokUrl: 'https://www.tiktok.com/@ivyssmh',
+    image: ivyFooImage,
+  },
+
+  {
+    slug: 'drew-foo',
+    name: 'Drew Foo',
+    category: 'FOO',
+    aliases: [''],
+    youtubeUrl: '',
+    tiktokUrl: 'https://www.tiktok.com/@drewnanaa?_r=1&_t=ZS-9BR0m0HVi53',
+    image: drewFooImage,
+  },
+
+  {
+    slug: 'zach-foo',
+    name: 'Zach Foo',
+    category: 'FOO',
+    aliases: ['DXTR', 'Brown'],
+    youtubeUrl: '',
+    tiktokUrl: 'https://www.tiktok.com/@tralaleloddot',
+    image: zachFooImage,
+  },
+
 
   
 ];
@@ -449,6 +489,9 @@ function MusicPlayer({ member }) {
     'dos-foo': dosAudio,
     'renzo-foo': renzoAudio,
     'daisuke-foo': daisukeAudio,
+    'ivy-foo': ivyAudio,
+    'drew-foo': drewAudio,
+    'zach-foo': zachAudio,
   };
 
   const audioSource = member ? memberAudioMap[normalizeMemberSlug(member.slug)] || '' : '';
@@ -729,6 +772,9 @@ function App() {
     'dos-foo': dosGifBackground,
     'renzo-foo': renzoGifBackground,
     'daisuke-foo': daisukeGifBackground,
+    'ivy-foo': ivyGifBackground,
+    'drew-foo': drewGifBackground,
+    'zach-foo': zachGifBackground,
   };
 
   return (
