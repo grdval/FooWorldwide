@@ -78,6 +78,15 @@ import drewGifBackground from './assets/drewfoo.gif';
 import zachFooImage from './assets/zachfoo.jpg';
 import zachAudio from './assets/zachfoo.mp3';
 import zachGifBackground from './assets/zachfoo.gif';
+import clentoyFooImage from './assets/clentoyfoo.jpg';
+import clentoyAudio from './assets/clentoyfoo.mp3';
+import clentoyGifBackground from './assets/clentoy.gif';
+import intelFooImage from './assets/intelfoo.jpg';
+import intelAudio from './assets/intelfoo.mp3';
+import intelGifBackground from './assets/intelfoo.gif';
+import querFooImage from './assets/querfoo.jpg';
+import querAudio from './assets/querfoo.mp3';
+import querGifBackground from './assets/querfoo.gif';
 
 
 
@@ -188,7 +197,7 @@ const memberDirectory = [
   {
     slug: 'dwight-foo',
     name: 'Dwight Foo',
-    category: 'HEAD FOO',
+    category: 'GODS',
     aliases: ['Who', 'Richman', 'Swaggero', 'Lovelace'],
     youtubeUrl: '',
     tiktokUrl: 'https://www.tiktok.com/@dwxyt.4fps',
@@ -341,7 +350,35 @@ const memberDirectory = [
     image: zachFooImage,
   },
 
+  {
+    slug: 'clentoy-foo',
+    name: 'Clentoy Foo',
+    category: 'FOO',
+    aliases: ['Richman', 'IDGAF'],
+    youtubeUrl: '',
+    tiktokUrl: 'https://www.tiktok.com/@iggybitoy?is_from_webapp=1&sender_device=pc',
+    image: clentoyFooImage,
+  },
 
+  {
+    slug: 'intel-foo',
+    name: 'Intel Foo',
+    category: 'FOO',
+    aliases: ['Faiyaz'],
+    youtubeUrl: '',
+    tiktokUrl: 'https://www.tiktok.com/@_.yr7b',
+    image: intelFooImage,
+  },
+
+  {
+    slug: 'quer-foo',
+    name: 'Quer Foo',
+    category: 'FOO',
+    aliases: ['Richman'],
+    youtubeUrl: '',
+    tiktokUrl: 'https://www.tiktok.com/@_.yr7b',
+    image: querFooImage,
+  },
   
 ];
 
@@ -492,6 +529,9 @@ function MusicPlayer({ member }) {
     'ivy-foo': ivyAudio,
     'drew-foo': drewAudio,
     'zach-foo': zachAudio,
+    'clentoy-foo': clentoyAudio,
+    'intel-foo': intelAudio,
+    'quer-foo': querAudio,
   };
 
   const audioSource = member ? memberAudioMap[normalizeMemberSlug(member.slug)] || '' : '';
@@ -775,6 +815,9 @@ function App() {
     'ivy-foo': ivyGifBackground,
     'drew-foo': drewGifBackground,
     'zach-foo': zachGifBackground,
+    'clentoy-foo': clentoyGifBackground,
+    'intel-foo': intelGifBackground,
+    'quer-foo': querGifBackground,
   };
 
   return (
